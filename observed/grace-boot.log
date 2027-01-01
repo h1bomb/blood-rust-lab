@@ -1,0 +1,15 @@
+==> [1/3] Compiling Grace C/SIMD runtime (clang -O3)...
+==> [2/3] Bootstrapping Stage-0 compiler from portable LLVM IR (zero Rust)...
+grace 0.2.17 (self-hosted, llvm, wasm32, dbm-verifier, algebraic-effects)
+==> [3/3] Self-compiling Stage-1 build/grace from compiler/main.grace...
+built build/grace (-O3) in 8634.1ms (elided 77 bounds, 23 div0)
+grace 0.2.17 (self-hosted, llvm, wasm32, dbm-verifier, algebraic-effects)
+==> Verifying Stage-1 == Stage-2 bit-for-bit fixed-point bootstrap...
+built build/grace-stage2 (-O3) in 2906.6ms (elided 77 bounds, 23 div0)
+emitted LLVM IR -> build/stage1.ll (15978147 B in 823.8ms)
+emitted LLVM IR -> build/stage2.ll (15978147 B in 884.5ms)
+  stage1.ll     : 0940050a41647396e5217b396a10b89cbc4546b858268f54de0bf15954e1256a
+  stage2.ll     : 0940050a41647396e5217b396a10b89cbc4546b858268f54de0bf15954e1256a
+  build/grace   : 4f1802818d9be26b69eced34da62f9b81ef74f9278a1e31e53752e0362db9810
+  grace-stage2  : 1a29be82993d590192dbc4eeac8b323e3f86fb3f5854d685fd870b17898863e9
+  FIXED POINT VERIFIED (bit-for-bit identical IR; Mach-O embeds per-link LC_UUID/codesign)

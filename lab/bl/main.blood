@@ -1,0 +1,10 @@
+namespace lab
+
+pub fn main() -> u8 needs { std.sys.Stdio, std.sys.Fs } fails { std.sys.IoError, std.json.Bad } {
+    let buf: std.bytes.Bytes = std.bytes.Bytes.new()
+    std.sys.Fs.read_into("input.json", mut buf)?
+    let doc: std.json.Doc = std.json.Doc.parse_bytes(buf.view_of())?
+    let len = doc.root().len()
+    std.sys.Stdio.write_out("${len}\n")?
+    0
+}

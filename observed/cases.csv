@@ -1,0 +1,38 @@
+case,input_json_string,want,Blood,Grace,Ichor,Rust-Value,Rust-Ignore
+1,"""[]""",0,0,0,0,0,0
+2,"""[1,2,3]""",3,3,3,3,3,3
+3,"""[0,-0,0.2,1.0,1e2,1E-2,2e+2]""",7,7,7,7,7,7
+4,"""[true,false,null]""",3,3,3,3,3,3
+5,"""[{},[],[1,2]]""",3,3,3,3,3,3
+6,"""[{\""id\"":2,\""note\"":\""中文🪶\""}]""",1,1,1,1,1,1
+7,"""[\""a\\tb\"",\""\\u4e2d\"",\""\\uD834\\uDD1E\""]""",3,3,3,3,3,3
+8,""" \n [1,\t2]\r\n""",2,2,2,2,2,2
+9,"""[\""\\\\\"",\""\\\""\"",\""\\/\"",\""\\b\"",\""\\f\"",\""\\n\"",\""\\r\""]""",7,7,7,7,7,7
+10,"""[{\""a\"":\""[{}]\"",\""b\"":{\""c\"":[]}}]""",1,1,1,1,1,1
+11,"""[{\""\"":null},{}]""",2,2,2,2,2,2
+12,"""[1,2,3,4,5,6,7,8,9,10]""",10,10,10,10,10,10
+13,"""[01]""",reject,reject,reject,reject,reject,reject
+14,"""[1.]""",reject,reject,reject,reject,reject,reject
+15,"""[1e+]""",reject,reject,reject,reject,reject,reject
+16,"""[+2]""",reject,reject,reject,reject,reject,reject
+17,"""[.3]""",reject,reject,reject,reject,reject,reject
+18,"""[-]""",reject,reject,reject,reject,reject,reject
+19,"""[1,]""",reject,reject,reject,reject,reject,reject
+20,"""[1 2]""",reject,reject,reject,reject,reject,reject
+21,"""[,1]""",reject,reject,reject,reject,reject,reject
+22,"""[1,,2]""",reject,reject,reject,reject,reject,reject
+23,"""[truee]""",reject,reject,reject,reject,reject,reject
+24,"""[tru]""",reject,reject,reject,reject,reject,reject
+25,"""[1] []""",reject,reject,reject,reject,reject,reject
+26,"""[{}]abc""",reject,reject,reject,reject,reject,reject
+27,"""[{\""x\"":1,}]""",reject,reject,reject,reject,reject,reject
+28,"""[{foo:1}]""",reject,reject,reject,reject,reject,reject
+29,"""[{\""a\"" 0}]""",reject,reject,reject,reject,reject,reject
+30,"""[{\""a\"":}]""",reject,reject,reject,reject,reject,reject
+31,"""[\""\\q\""]""",reject,reject,reject,reject,reject,reject
+32,"""[\""\\u12\""]""",reject,reject,reject,reject,reject,reject
+33,"""[\""a\nb\""]""",reject,reject,reject,reject,reject,reject
+34,"""[\""a\tb\""]""",reject,reject,reject,reject,reject,reject
+35,"""[/*ok*/1]""",reject,reject,reject,reject,reject,reject
+36,"""[null""",reject,reject,reject,reject,reject,reject
+37,"""[false,{}""",reject,reject,reject,reject,reject,reject

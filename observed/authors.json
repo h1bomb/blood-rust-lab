@@ -1,0 +1,90 @@
+{
+  "code": [
+    {
+      "name": "collatz",
+      "ichor_ms": 110.4,
+      "grace_ms": 145.46,
+      "blood_ms": 176.13,
+      "blood_wrap_ms": 109.93
+    },
+    {
+      "name": "vec_sum",
+      "ichor_ms": 7.93,
+      "grace_ms": 9.28,
+      "blood_ms": 138.57,
+      "blood_wrap_ms": 46.49
+    },
+    {
+      "name": "sieve_50m",
+      "ichor_ms": 128.98,
+      "grace_ms": 140.21,
+      "blood_ms": 144.5,
+      "blood_wrap_ms": 126.45
+    },
+    {
+      "name": "quicksort_2m",
+      "ichor_ms": 121.43,
+      "grace_ms": 121.94,
+      "blood_ms": 127.12,
+      "blood_wrap_ms": 123.84
+    },
+    {
+      "name": "tail_lcg",
+      "ichor_ms": 6.89,
+      "grace_ms": 6.48,
+      "blood_ms": 72.41,
+      "blood_wrap_ms": 73.03
+    }
+  ],
+  "lib": [
+    {
+      "name": "crc32c",
+      "ichor_ms": 15.04,
+      "grace_ms": 15.0,
+      "blood_ms": 34.52
+    },
+    {
+      "name": "sha256",
+      "ichor_ms": 35.6,
+      "grace_ms": 36.17,
+      "blood_ms": 35.81
+    },
+    {
+      "name": "base64",
+      "ichor_ms": 16.45,
+      "grace_ms": 17.04,
+      "blood_ms": 16.1
+    },
+    {
+      "name": "churn",
+      "ichor_ms": 152.37,
+      "grace_ms": 978.74,
+      "blood_ms": 316.64,
+      "blood_wrap_ms": 222.42
+    },
+    {
+      "name": "mapint",
+      "ichor_ms": 20.08,
+      "grace_ms": 21.26,
+      "blood_ms": 24.77
+    },
+    {
+      "name": "heap",
+      "ichor_ms": 46.49,
+      "grace_ms": 47.5,
+      "blood_ms": 93.33
+    },
+    {
+      "name": "sort",
+      "ichor_ms": 17.51,
+      "grace_ms": 18.72,
+      "blood_ms": 27.79
+    },
+    {
+      "name": "json",
+      "ichor_ms": 10.4,
+      "grace_ms": 13.62,
+      "blood_ms": 11.76
+    }
+  ]
+}

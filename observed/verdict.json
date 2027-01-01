@@ -1,0 +1,51 @@
+[
+  {
+    "step": "initial",
+    "body": "fn base_price(x: i64) -> i64 { x + 2 }",
+    "rc": 0,
+    "ms": 1685.838,
+    "out": "ok listed=0 picked=3 executed=3 passed=3 failed=0 skipped=0 refused=0\n"
+  },
+  {
+    "step": "warm",
+    "body": "fn base_price(x: i64) -> i64 { x + 2 }",
+    "rc": 0,
+    "ms": 10.861,
+    "out": "ok listed=0 picked=3 executed=0 passed=3 failed=0 skipped=0 refused=0 cached=3\n"
+  },
+  {
+    "step": "equivalent",
+    "body": "fn base_price(x: i64) -> i64 { 2 + x }",
+    "rc": 0,
+    "ms": 634.47,
+    "out": "ok listed=0 picked=3 executed=2 passed=3 failed=0 skipped=0 refused=0 cached=1\n"
+  },
+  {
+    "step": "force",
+    "body": "fn base_price(x: i64) -> i64 { 2 + x }",
+    "rc": 0,
+    "ms": 409.855,
+    "out": "ok listed=0 picked=3 executed=3 passed=3 failed=0 skipped=0 refused=0\n"
+  },
+  {
+    "step": "wrong",
+    "body": "fn base_price(x: i64) -> i64 { x + 3 }",
+    "rc": 1,
+    "ms": 669.641,
+    "out": "query-v2 test scope=workspace\nlab.long order (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in lab:lab.long order (main.blood:5)\n6 != 5\n\n  rerun: blood test 'lab.long order' --engine native\nlab.short order (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in lab:lab.short order (main.blood:4)\n4 != 3\n\n  rerun: blood test 'lab.short order' --engine native\nlisted=0 picked=3 executed=2 passed=1 failed=2 skipped=0 refused=0 cached=1\n"
+  },
+  {
+    "step": "wrong_again",
+    "body": "fn base_price(x: i64) -> i64 { x + 3 }",
+    "rc": 1,
+    "ms": 397.749,
+    "out": "query-v2 test scope=workspace\nlab.long order (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in lab:lab.long order (main.blood:5)\n6 != 5\n\n  rerun: blood test 'lab.long order' --engine native\nlab.short order (depth 0, Direct) native\n  fail cases=1: blood failure: assert failed in lab:lab.short order (main.blood:4)\n4 != 3\n\n  rerun: blood test 'lab.short order' --engine native\nlisted=0 picked=3 executed=2 passed=1 failed=2 skipped=0 refused=0 cached=1\n"
+  },
+  {
+    "step": "restore",
+    "body": "fn base_price(x: i64) -> i64 { x + 2 }",
+    "rc": 0,
+    "ms": 146.139,
+    "out": "ok listed=0 picked=3 executed=0 passed=3 failed=0 skipped=0 refused=0 cached=3\n"
+  }
+]

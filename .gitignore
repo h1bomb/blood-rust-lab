@@ -1,0 +1,21 @@
+# downloaded toolchains and generated outputs (not part of the published kit)
+dl/
+src/
+home/
+tmp/
+cache/
+lab/bin/
+blood-subset/
+blood-loop.jsonl
+replay.jsonl
+authors.json
+*.partial
+
+# build artifacts
+target/
+lab/rs/target/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
